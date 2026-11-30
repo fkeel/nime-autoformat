@@ -1,0 +1,21 @@
+folder,title,authors,abstract_words,description_words,images,audio,video,docs,quirks,anon_style,leaks
+01_song-sounding-keyboard,song (sounding keyboard),3,121,1382,2,0,0,-,clean,anonymous,
+02_distances-immersive,[Distances.Immersive],1,192,545,2,1,0,docx,,blackbar,docx_metadata;github_https
+03_errors-manual-social,Errors (Manual Social),1,278,992,1,1,1,pdf,,numbered,exif_artist;github_bare;pdf_metadata
+04_intelligent-tremolo-chimes-sound,‘intelligent’ (Tremolo-chimes Sound),3,197,1501,3,0,0,md,markdown_in_fields,redacted_tag,github_md_link;md_html_comment;self_citation
+05_interfaces-pillow,Interfaces Pillow,2,545,986,1,2,0,-,abstract_too_long,anonymous,github_io;id3_artist
+06_neurimeartwork,NeurimeArtwork,2,232,1091,2,0,1,docx,html_pasted,xxx,acknowledgements;docx_hidden_name;gitlab
+07_seis8s-zine,[Seis8s.Zine],4,0,1304,1,0,0,pdf,abstract_empty_in_form,none,email_in_rider;github_https;style:none
+08_neuroscape-construction,Neuroscape Construction,4,190,630,1,1,0,md,,removed,anon_repo_ok
+09_bridging-soundbarrier,Bridging / Soundbarrier_,11,292,1130,2,1,1,-,many_authors,initials,github_raw;style:initials;video_credit
+10_three-immersive-zine,"Three, Immersive, Zine",3,214,378,2,0,0,docx,smart_quotes_emoji,affil_kept,docx_metadata;irb_affiliation;style:affil_kept
+11_mundineuroscape,MundiNeuroscape,1,228,1035,1,1,0,pdf,,blackbar,github_org;pdf_overlay_redaction
+12_click-rand-2-click-rand-2,Click::rand#2 / Click::rand#2,1,185,929,6,0,0,-,captions_missing,anonymous,exif_artist;image_credit;name_in_rider
+13_acousticinteraction,AcousticInteraction,1,177,614,2,1,1,md,single_author_all_caps,redacted_tag,bio_names;github_https
+14_iguazu-systems-sounding-l-uten,Ψυχή / 声の庭 / Iguazu (Systems Sounding) — “Läuten” 🎐,2,131,1459,1,1,0,docx,unicode_title,numbered,affiliation_in_text;anon_repo_ok
+15_river-mirror,River / Mirror,1,210,483,2,0,1,pdf,,xxx,github_bare;pdf_metadata;self_citation
+16_environmentmirror,EnvironmentMirror,1,151,1509,2,2,0,-,bio_in_description;line_breaks_everywhere,anonymous,id3_artist;partial_redaction
+17_rain-localized,[Rain.Localized],4,148,46,2,0,0,md,description_short,removed,github_md_link;md_html_comment
+18_mindfulness-installation,Mindfulness Installation,1,233,3847,2,1,1,docx,description_long,blackbar,docx_hidden_name;docx_metadata;github_io;video_credit
+19_zine-structure-feedback-failed-for-struc,Zine Structure: Feedback Failed for Structure Interface,3,177,465,1,0,0,pdf,formatted_doc_disagrees_with_form,anonymous,filename;pdf_metadata
+20_sound-soundscaper,Sound / Soundscaper,2,284,888,3,1,1,md+docx+pdf,weird_filenames,redacted_tag,acknowledgements;exif_artist;filename;github_https

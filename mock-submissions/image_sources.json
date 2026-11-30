@@ -1,0 +1,442 @@
+[
+  {
+    "file": "generated_submission\\submission 1\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/0/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/yC-Yzbqy7PY",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 1\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/1/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/LNRyGwIJr5c",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 1\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/2/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/N7XodRrbzS0",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 1\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/3/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/Dl6jeyfihLk",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 2\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/4/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/y83Je1OC6Wc",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 2\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/5/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/LF8gK8-HGSg",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 2\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/6/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/tAKXap853rY",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 2\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/7/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/BbQLHCpVUqA",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 3\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/8/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/xII7efH1G6o",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 3\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/9/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/ABDTiLqDhJA",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 3\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/10/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/6J--NXulQCs",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 3\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/11/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Cm7oKel-X2Q",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 4\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/12/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/I_9ILwtsl_k",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 4\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/13/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/3MtiSMdnoCo",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 4\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/14/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/IQ1kOQTJrOQ",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 4\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/15/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/NYDo21ssGao",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 5\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/16/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/gkT4FfgHO5o",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 5\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/17/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Ven2CV8IJ5A",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 5\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/18/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Ps2n0rShqaM",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 5\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/19/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/P7Lh0usGcuk",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 6\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/20/1000/600",
+    "author": "Aleks Dorohovich",
+    "photo_page": "https://unsplash.com/photos/nJdwUHmaY8A",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 6\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/21/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/jVb0mSn0LbE",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 6\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/22/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/du_OrQAA4r0",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 6\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/23/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/8yqds_91OLw",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 7\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/24/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/cZhUxIQjILg",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 7\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/25/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/Iuq0EL4EINY",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 7\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/26/1000/600",
+    "author": "Vadim Sherbakov",
+    "photo_page": "https://unsplash.com/photos/tCICLJ5ktBE",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 7\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/27/1000/600",
+    "author": "Yoni Kaplan-Nadel",
+    "photo_page": "https://unsplash.com/photos/iJnZwLBOB1I",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 8\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/28/1000/600",
+    "author": "Jerry Adney",
+    "photo_page": "https://unsplash.com/photos/_WiFMBRT7Aw",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 8\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/29/1000/600",
+    "author": "Go Wild",
+    "photo_page": "https://unsplash.com/photos/V0yAek6BgGk",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 8\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/30/1000/600",
+    "author": "Shyamanta Baruah",
+    "photo_page": "https://unsplash.com/photos/aeVA-j1y2BY",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 8\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/31/1000/600",
+    "author": "How-Soon Ngu",
+    "photo_page": "https://unsplash.com/photos/7Vz3DtQDT3Q",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 9\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/32/1000/600",
+    "author": "Rodrigo Melo",
+    "photo_page": "https://unsplash.com/photos/eG3k60PrTGY",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 9\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/33/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/LBI7cgq3pbM",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 9\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/34/1000/600",
+    "author": "Aleks Dorohovich",
+    "photo_page": "https://unsplash.com/photos/zZvsEMPxjIA",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 9\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/35/1000/600",
+    "author": "Shane Colella",
+    "photo_page": "https://unsplash.com/photos/znM0ujn2RUA",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 10\\images\\image_01.jpg",
+    "download_url": "https://picsum.photos/id/36/1000/600",
+    "author": "Vadim Sherbakov",
+    "photo_page": "https://unsplash.com/photos/osSryggkso4",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 10\\images\\image_02.jpg",
+    "download_url": "https://picsum.photos/id/37/1000/600",
+    "author": "Austin Neill",
+    "photo_page": "https://unsplash.com/photos/erTjj730fMk",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 10\\images\\image_03.jpg",
+    "download_url": "https://picsum.photos/id/38/1000/600",
+    "author": "Allyson Souza",
+    "photo_page": "https://unsplash.com/photos/JabLtzJl8bc",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission\\submission 10\\images\\image_04.jpg",
+    "download_url": "https://picsum.photos/id/39/1000/600",
+    "author": "Luke Chesser",
+    "photo_page": "https://unsplash.com/photos/pFqrYbhIAXs",
+    "retrieved": "2026-11-02"
+  },
+  {
+    "file": "generated_submission/submission 11/images/image_01.jpg",
+    "download_url": "https://picsum.photos/id/0/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/yC-Yzbqy7PY",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 1\\images\\image_01.jpg"
+  },
+  {
+    "file": "generated_submission/submission 11/images/image_02.jpg",
+    "download_url": "https://picsum.photos/id/1/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/LNRyGwIJr5c",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 1\\images\\image_02.jpg"
+  },
+  {
+    "file": "generated_submission/submission 11/images/image_03.jpg",
+    "download_url": "https://picsum.photos/id/2/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/N7XodRrbzS0",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 1\\images\\image_03.jpg"
+  },
+  {
+    "file": "generated_submission/submission 11/images/image_04.jpg",
+    "download_url": "https://picsum.photos/id/3/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/Dl6jeyfihLk",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 1\\images\\image_04.jpg"
+  },
+  {
+    "file": "generated_submission/submission 12/images/image_01.jpg",
+    "download_url": "https://picsum.photos/id/4/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/y83Je1OC6Wc",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 2\\images\\image_01.jpg"
+  },
+  {
+    "file": "generated_submission/submission 12/images/image_02.jpg",
+    "download_url": "https://picsum.photos/id/5/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/LF8gK8-HGSg",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 2\\images\\image_02.jpg"
+  },
+  {
+    "file": "generated_submission/submission 12/images/image_03.jpg",
+    "download_url": "https://picsum.photos/id/6/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/tAKXap853rY",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 2\\images\\image_03.jpg"
+  },
+  {
+    "file": "generated_submission/submission 12/images/image_04.jpg",
+    "download_url": "https://picsum.photos/id/7/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/BbQLHCpVUqA",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 2\\images\\image_04.jpg"
+  },
+  {
+    "file": "generated_submission/submission 13/images/image_01.jpg",
+    "download_url": "https://picsum.photos/id/8/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/xII7efH1G6o",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 3\\images\\image_01.jpg"
+  },
+  {
+    "file": "generated_submission/submission 13/images/image_02.jpg",
+    "download_url": "https://picsum.photos/id/9/1000/600",
+    "author": "Alejandro Escamilla",
+    "photo_page": "https://unsplash.com/photos/ABDTiLqDhJA",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 3\\images\\image_02.jpg"
+  },
+  {
+    "file": "generated_submission/submission 13/images/image_03.jpg",
+    "download_url": "https://picsum.photos/id/10/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/6J--NXulQCs",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 3\\images\\image_03.jpg"
+  },
+  {
+    "file": "generated_submission/submission 13/images/image_04.jpg",
+    "download_url": "https://picsum.photos/id/11/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Cm7oKel-X2Q",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 3\\images\\image_04.jpg"
+  },
+  {
+    "file": "generated_submission/submission 14/images/image_01.jpg",
+    "download_url": "https://picsum.photos/id/12/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/I_9ILwtsl_k",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 4\\images\\image_01.jpg"
+  },
+  {
+    "file": "generated_submission/submission 14/images/image_02.jpg",
+    "download_url": "https://picsum.photos/id/13/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/3MtiSMdnoCo",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 4\\images\\image_02.jpg"
+  },
+  {
+    "file": "generated_submission/submission 14/images/image_03.jpg",
+    "download_url": "https://picsum.photos/id/14/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/IQ1kOQTJrOQ",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 4\\images\\image_03.jpg"
+  },
+  {
+    "file": "generated_submission/submission 14/images/image_04.jpg",
+    "download_url": "https://picsum.photos/id/15/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/NYDo21ssGao",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 4\\images\\image_04.jpg"
+  },
+  {
+    "file": "generated_submission/submission 15/images/image_01.jpg",
+    "download_url": "https://picsum.photos/id/16/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/gkT4FfgHO5o",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 5\\images\\image_01.jpg"
+  },
+  {
+    "file": "generated_submission/submission 15/images/image_02.jpg",
+    "download_url": "https://picsum.photos/id/17/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Ven2CV8IJ5A",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 5\\images\\image_02.jpg"
+  },
+  {
+    "file": "generated_submission/submission 15/images/image_03.jpg",
+    "download_url": "https://picsum.photos/id/18/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/Ps2n0rShqaM",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 5\\images\\image_03.jpg"
+  },
+  {
+    "file": "generated_submission/submission 15/images/image_04.jpg",
+    "download_url": "https://picsum.photos/id/19/1000/600",
+    "author": "Paul Jarvis",
+    "photo_page": "https://unsplash.com/photos/P7Lh0usGcuk",
+    "retrieved": "2026-11-02",
+    "copied_from": "generated_submission\\submission 5\\images\\image_04.jpg"
+  }
+]

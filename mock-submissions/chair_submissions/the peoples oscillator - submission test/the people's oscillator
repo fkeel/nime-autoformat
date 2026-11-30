@@ -1,0 +1,99 @@
+# [TEST SUBMISSION] The People's Oscillator: A Populism-Powered Musical Instrument
+
+**Track:** NIME 2027 — Artifacts & Ideas
+
+**Contribution type:** Experimental musical instrument, critical design, speculative musical interaction
+
+**Status:** Entirely fictional — platform testing only
+
+## Abstract
+
+The People's Oscillator (TPO) is a fictional participatory musical instrument that converts collective opinions into sound. Drawing on the rhetoric and mechanisms of political populism, the instrument invites audiences to vote on musical parameters while an algorithm progressively amplifies majority preferences and suppresses minority contributions.
+
+The resulting performance explores how apparently democratic participation can produce increasingly homogeneous, polarized, and authoritarian musical outcomes. Through exaggerated interaction mechanisms, TPO questions the relationship between collective agency, algorithmic mediation, and musical expression.
+
+The project is presented as a speculative design proposal combining instrument design, political satire, and critical reflection on participatory technologies.
+
+## Description of the Work
+
+### Concept
+
+The People's Oscillator is based on a simple premise: what happens when a musical instrument behaves like a populist political system?
+
+Audience members participate through a fictional voting interface, expressing preferences about pitch, rhythm, timbre, and intensity. These preferences are translated into control signals for a modular synthesizer.
+
+Rather than treating all contributions equally, the system applies a series of deliberately problematic algorithms:
+
+- **The Majority Rules:** The most popular preference determines the sound, while minority preferences are progressively attenuated.
+- **The Loudest Voice:** The most extreme input receives disproportionate influence.
+- **The People's Filter:** Musical complexity is reduced to emphasize supposedly universal preferences.
+- **The Opposition Suppressor:** Dissonant or conflicting contributions are removed from the output.
+- **The Charismatic Leader:** A single participant temporarily gains control of the entire instrument.
+
+As the performance develops, the audience encounters an apparent paradox: increasing participation does not necessarily produce greater musical diversity.
+
+### Artistic and Critical Approach
+
+TPO uses musical interaction as a metaphor for political representation and algorithmic power.
+
+The instrument does not attempt to model real political systems accurately. Instead, it exaggerates selected mechanisms associated with populist rhetoric, majoritarianism, and the concentration of authority.
+
+The project asks whether collective musical control necessarily produces democratic musical outcomes, and how interface design influences whose contributions become audible.
+
+## Development and Contribution
+
+This fictional submission describes a speculative prototype consisting of a participatory voting interface, a computational decision-making engine, and a Eurorack synthesizer.
+
+In the proposed implementation, audience preferences are processed by a microcontroller or computer and translated into MIDI or control voltage (CV) signals. These signals modify oscillator frequency, filter cutoff, rhythmic patterns, and amplitude.
+
+The project's contribution lies in combining musical instrument design with critical reflection on participation and representation.
+
+Rather than proposing a more efficient musical controller, TPO intentionally introduces problematic interaction mechanisms to provoke discussion.
+
+The proposed contribution is relevant to NIME through its exploration of collective musical agency, participatory interfaces, algorithmic mediation, and critical instrument design.
+
+**Development status:** Fictional concept prepared exclusively to test the NIME 2027 submission platform. No implementation, experiments, or evaluation have been conducted.
+
+## Presentation Requirements
+
+**Proposed format:** Poster with optional interactive demonstration.
+
+**Space:** One poster stand and one small table.
+
+**Equipment:** Laptop, audio interface, small speakers, and optional modular synthesizer.
+
+**Power:** One standard electrical outlet.
+
+**Network:** Local Wi-Fi if an interactive demonstration is implemented.
+
+**Sound:** Moderate volume, preferably through headphones.
+
+**Accessibility:** Visual explanations of all sound-generating mechanisms, with captions and textual descriptions.
+
+**Safety:** No unusual physical or electrical risks anticipated beyond standard equipment precautions.
+
+These requirements are hypothetical and included for platform testing.
+
+## Ethical Statement
+
+The proposed instrument engages with political rhetoric and collective decision-making through satire. It is not intended to promote any political party, movement, or ideology.
+
+A real implementation would require informed consent for audience participation, transparent communication about how inputs are processed, and safeguards against collecting identifiable political opinions.
+
+This fictional submission involves no human participants or collected data.
+
+**Generative AI disclosure:** ChatGPT (OpenAI) was used to generate the fictional concept, submission text, and supporting materials for testing purposes.
+
+## References and Related Resources
+
+No formal references are included in this fictional test submission. A real submission would situate the work within relevant literature on critical design, participatory musical interaction, and algorithmic mediation.
+
+## Related Submissions
+
+None.
+
+## Previous Presentation or Publication
+
+None. This project is fictional and has not been presented or published.
+
+
