@@ -2,6 +2,10 @@
 
 Convert NIME mock submissions into editable LaTeX, formatted PDFs and offline HTML pages with audio, video and supporting documents.
 
+## AI Usage
+Except for this message, all code as well as the readme are generated using Codex GPT-6.2 Astra
+
+
 **[Browse all 36 rendered examples](output/v0.1.0/rendered/html/index.html) · [Open the PDFs](output/v0.1.0/rendered/) · [Open the editable LaTeX](output/v0.1.0/latex/)**
 
 Download or clone the repository and open the HTML index in a browser. Each submission page links to its PDF. The local media players work offline. External video links need an internet connection.
